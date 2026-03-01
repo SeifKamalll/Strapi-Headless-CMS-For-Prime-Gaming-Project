@@ -1,0 +1,94 @@
+{
+  "kind": "collectionType",
+  "collectionName": "games",
+  "info": {
+    "singularName": "game",
+    "pluralName": "games",
+    "displayName": "game"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "price": {
+      "type": "decimal",
+      "required": true
+    },
+    "disprice": {
+      "type": "decimal"
+    },
+    "des": {
+      "type": "text"
+    },
+    "date": {
+      "type": "date"
+    },
+    "cover": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "genres": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::genre.genre",
+      "inversedBy": "games"
+    },
+    "platforms": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::platform.platform",
+      "inversedBy": "games"
+    },
+    "order": {
+      "type": "integer"
+    },
+    "Popular": {
+      "type": "boolean"
+    },
+    "rate": {
+      "type": "decimal"
+    },
+    "trending": {
+      "type": "boolean"
+    },
+    "description": {
+      "type": "text"
+    },
+    "Review": {
+      "type": "boolean"
+    },
+    "release": {
+      "type": "string"
+    },
+    "upcoming": {
+      "type": "boolean"
+    },
+    "online": {
+      "type": "boolean"
+    },
+    "free": {
+      "type": "boolean"
+    }
+  }
+}
